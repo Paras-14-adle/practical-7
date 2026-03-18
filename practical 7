@@ -1,0 +1,154 @@
+<html>
+<head>
+
+    <title> Tribute to Ratan Tata</title>
+    <style>
+        body {
+            background-color: AliceBlue;
+            font-family: Times Now Roman;
+            margin: 0;
+            padding: 0;
+            color: DarkSlateGray;
+        }
+
+        .navbar {
+            background-color: MidnightBlue;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            padding: 18px 0;
+        }
+
+        .navbar a {
+            color: White;
+            text-decoration: none;
+            padding: 0 25px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+
+        .navbar a:hover {
+            color: Gold;
+        }
+
+        .main-container {
+            width: 75%;
+            max-width: 900px;
+            margin: 50px auto;
+            background-color: White;
+            padding: 40px;
+            border: 10px double MidnightBlue;
+            border-radius: 4px;
+        }
+
+        h1 {
+            text-align: center;
+            color: DarkBlue;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .sub-heading {
+            color: DimGray;
+            font-style: italic;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 1.2em;
+        }
+
+        .image-box {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .image-box img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid LightGray;
+        }
+
+        .content-box {
+            line-height: 1.8;
+            font-size: 1.1em;
+            text-align: justify;
+            padding: 0 20px;
+        }
+
+        .content-box b {
+            color: MidnightBlue;
+        }
+
+        .footer-text {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            font-size: 0.9em;
+            color: Gray;
+            border-top: 1px solid Gainsboro;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Legacy</a>
+        <a href="#">Philanthropy</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="main-container">
+        <h1>Sir Ratan Naval Tata</h1>
+        <p class="sub-heading">"I don't believe in taking right decisions. I take decisions and then make them right."</p>
+        
+        <div class="image-box">
+            <img src="C:\Users\Nikhil Adle\Downloads\img.ratan tata.webp">
+        </div>
+
+        <div class="content-box">
+            <p>
+                <b>Sir Ratan Tata</b> was a visionary leader, philanthropist, and the former chairman of the Tata Group. Known for his immense humility and ethical business practices, he transformed the Tata Group 
+       
+       
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Legacy</a>
+        <a href="#">Philanthropy</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="main-container">
+       
+        <div class="content-box">
+            <p>
+                <b>Sir Ratan Tata</b> was a visionary leader, philanthropist, and the former chairman of the Tata Group. Known for his immense humility and ethical business practices, he transformed the Tata Group into a global powerhouse while ensuring that the majority of its profits went back into society through various charitable trusts.
+            </p>
+            
+            <p>
+                <b>His Incredible Legacy:</b>
+                <ul>
+                    <li><b>Global Expansion:</b> He led the acquisition of international giants like Jaguar Land Rover, Corus Steel, and Tetley Tea.</li>
+                    <li><b>Innovation:</b> He spearheaded the development of the Tata Nano, aiming to provide safe and affordable transport for every Indian family.</li>
+                    <li><b>Philanthropy:</b> Roughly 66% of Tata Sons' equity is held by philanthropic trusts, supporting education, health, and rural development.</li>
+                    <li><b>Honors:</b> He was awarded the <b>Padma Vibhushan</b> in 2008 and the <b>Padma Bhushan</b> in 2000 for his service to the nation.</li>
+                </ul>
+            </p>
+            <p>
+                Even after his passing, his principles of "Business with Purpose" continue to inspire millions of entrepreneurs and students across the globe.
+            </p>
+        </div>
+
+        <p class="footer-text">
+            Practical No. 7 | Developed by: <b>Paras G Adle</b> | Roll No: CS25035
+        </p>
+    </div>
+
+</body>
+</html>
